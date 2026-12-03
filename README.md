@@ -76,7 +76,7 @@ PatientEntity ──< ScreeningSessionEntity ──< EyeExaminationEntity ──
 - **`ReportExportService.swift`** renders `SingleReportExportPage` offscreen using SwiftUI's `ImageRenderer` at `scale = 3` (`compressionQuality: 0.92`), compositing each eye's retinal image with its disc/cup segmentation overlay, `CDR` label, and AI disclaimer footer.
 - **`ExportJPGsSheet.swift`** previews generated `ExportItem` payloads and saves selected JPEGs via `PHPhotoLibrary.requestAuthorization(for: .addOnly)` and `PHAssetCreationRequest`.
 
-## Preview
+
 
 <!-- Opsional: upload screenshot app ke repo lalu aktifkan blok di bawah -->
 <!--
